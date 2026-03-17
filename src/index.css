@@ -1,0 +1,70 @@
+body{
+  background-color: hsl(0, 2%, 8%);
+}
+.todo{
+  text-align: center;
+  margin-top: 50px;
+}
+h1{
+  font-size: 4.5rem;
+  color: white;
+}
+button{
+  font-size: 1.4rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  color: white;
+  border:none;
+  border-radius: 5px;
+  cursor:pointer;
+  transition: background-color 0.5s ease;
+}
+.add{
+  background-color: green;
+
+}
+.add:hover{
+  background-color: rgb(6, 195, 10);
+}
+.delete{
+background-color: red;
+}
+.delete:hover{
+  background-color: rgb(154, 70, 70);
+}
+.move{
+  background-color: rgb(105, 189, 222);
+}
+.move:hover{
+  background-color: rgb(17, 116, 155);
+}
+input[type="text"]{
+  font-size: 1.4rem;
+  padding: 9px;
+  border: 2px solid hsla(0, 0%, 80%, 0.726);
+  border-radius: 5px;
+  color:hsl(0, 0%, 50%);
+}
+ol{
+  padding: 0;
+}
+li{
+  font-size: 1.8rem;
+  font-weight: bold;
+  padding: 10px;
+  background-color: hsl(0, 0%, 92%);
+  margin-bottom:10px;
+  border: 2px solid hsla(0, 0%, 80%, 0.5);
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.text{
+  flex:1;
+}
+.delete, .move{
+padding: 7px 12px;
+font-size: 1.2rem;
+margin-left: 10px;
+}
